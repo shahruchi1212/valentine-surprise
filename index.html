@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Valentine ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #0f172a, #020617);
+  min-height: 100vh;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Screens */
+.screen { display: none; width: 100%; }
+.screen.active { display: flex; justify-content: center; }
+
+/* Card */
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  padding: 22px;
+  border-radius: 22px;
+  width: 92%;
+  max-width: 380px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.7);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+/* Headings */
+h1 { font-size: 22px; margin-bottom: 10px; }
+h2 { font-size: 20px; color: #fb7185; margin-bottom: 12px; }
+p  { font-size: 14.5px; line-height: 1.7; color: #e5e7eb; }
+
+/* Button */
+button {
+  margin-top: 18px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #f43f5e, #fb7185);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Input */
+input {
+  margin-top: 12px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Error */
+.error {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #fda4af;
+}
+
+/* Scroll text */
+.scroll-box {
+  margin-top: 12px;
+  height: 180px;
+  overflow: hidden;
+  position: relative;
+}
+.scroll-text {
+  position: absolute;
+  width: 100%;
+  animation: scrollUp 70s linear infinite;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.love {
+  color: #fb7185;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Image */
+.image-wrapper {
+  margin-top: 14px;
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Floating lights */
+.light {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: rgba(251,113,133,0.7);
+  border-radius: 50%;
+  animation: floatUp 8s linear infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes scrollUp {
+  0%   { top: 100%; }
+  100% { top: -900%; }
+}
+
+@keyframes floatUp {
+  0%   { transform: translateY(100vh); opacity: 0; }
+  30%  { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SCREEN 1 -->
+<div id="screen1" class="screen active">
+  <div class="card">
+    <h1>Hey My Love 🖤</h1>
+    <p>
+      After 13 years,<br>
+      I still smile when I think of you.<br><br>
+      Before opening this gift,<br>
+      answer one small question 💭
+    </p>
+    <button onclick="goToDate()">🎁 Open Surprise</button>
+  </div>
+</div>
+
+<!-- SCREEN 2 -->
+<div id="screen2" class="screen">
+  <div class="card">
+    <h2>Our Special Day 💞</h2>
+    <p>Enter our special date (DDMMYY)</p>
+    <input id="dateInput" placeholder="••••••" />
+    <button onclick="checkDate()">Unlock ❤️</button>
+    <div id="error" class="error"></div>
+  </div>
+</div>
+
+<!-- SCREEN 3 -->
+<div id="screen3" class="screen">
+  <div class="card">
+    <h2>Happy Valentine’s Day ❤️</h2>
+
+    <div class="scroll-box">
+      <div class="scroll-text">
+
+        13 years ago,<br>
+        we didn’t know what forever meant…<br>
+        we just knew we didn’t want to lose each other.<br><br>
+
+        We were young,<br>
+        imperfect,<br>
+        learning life while holding hands.<br><br>
+
+        We made mistakes.<br>
+        We hurt each other sometimes.<br>
+        We stayed quiet when we should have spoken.<br><br>
+
+        But even then,<br>
+        I never stopped choosing you.<br><br>
+
+        Through distance,<br>
+        misunderstandings,<br>
+        responsibilities,<br>
+        and days when love felt heavy…<br><br>
+
+        You stayed.<br>
+        And so did I.<br><br>
+
+        You became more than my partner.<br>
+        You became my comfort,<br>
+        my safety,<br>
+        my strongest support.<br><br>
+
+        When I was tired,<br>
+        you held me.<br>
+        When I was silent,<br>
+        you understood.<br><br>
+
+        <span class="love">I LOVE YOU</span><br><br>
+
+        I love you for your patience,<br>
+        for your effort,<br>
+        for never giving up on us.<br><br>
+
+        I love you not just on happy days,<br>
+        but on the hard ones too.<br><br>
+
+        This Valentine’s Day,<br>
+        I don’t promise perfection.<br>
+        I promise honesty,<br>
+        loyalty,<br>
+        and growth — together.<br><br>
+
+        After 13 years,<br>
+        my heart still finds peace in you.<br><br>
+
+        Still you.<br>
+        Still us.<br>
+        Always ❤️
+
+      </div>
+    </div>
+
+    <div class="image-wrapper">
+      <img id="slideshow" src="photos/photo1.jpg">
+    </div>
+  </div>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const photos = Array.from({length:20}, (_,i)=>`photos/photo${i+1}.jpg`);
+let index = 0;
+let started = false;
+
+function goToDate() {
+  switchScreen(1,2);
+}
+
+function checkDate() {
+  const val = document.getElementById("dateInput").value.trim();
+  if (val === "121212") {
+    switchScreen(2,3);
+    startSurprise();
+  } else {
+    document.getElementById("error").innerText =
+      "Oops… that’s not our special day 😘 Think again, my love ❤️";
+  }
+}
+
+function switchScreen(from,to){
+  document.getElementById(`screen${from}`).classList.remove("active");
+  document.getElementById(`screen${to}`).classList.add("active");
+}
+
+function startSurprise() {
+  document.getElementById("bgMusic").play().catch(()=>{});
+
+  if (!started) {
+    started = true;
+    setInterval(() => {
+      index = (index + 1) % photos.length;
+      document.getElementById("slideshow").src = photos[index];
+    }, 2800);
+
+    setInterval(createLight, 450);
+  }
+}
+
+function createLight() {
+  const light = document.createElement("div");
+  light.className = "light";
+  light.style.left = Math.random()*100 + "vw";
+  document.body.appendChild(light);
+  setTimeout(()=>light.remove(),8000);
+}
+</script>
+
+</body>
+</html>
